@@ -1,3 +1,4 @@
+from collections.abc import Iterable as _Iterable
 from grapycal.sobjects.functionNode import FunctionNode
 import math
 
