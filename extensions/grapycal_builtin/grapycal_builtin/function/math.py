@@ -9,6 +9,15 @@ from grapycal import (
 from grapycal.sobjects.functionNode import FunctionNode
 from grapycal.sobjects.sourceNode import SourceNode
 
+
+def _sum_items(items):
+    if len(items) == 0:
+        return 0
+    total = items[0]
+    for d in items[1:]:
+        total = total + d
+    return total
+
 class AdditionNode(FunctionNode):
     '''
     Adds a set of values together. The values can be of any addable type, such as numbers, NumPy arrays,
