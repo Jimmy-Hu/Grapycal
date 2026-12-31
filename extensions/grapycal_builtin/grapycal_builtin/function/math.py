@@ -18,6 +18,15 @@ def _sum_items(items):
         total = total + d
     return total
 
+
+def _product_items(items):
+    if len(items) == 0:
+        return 1
+    product = items[0]
+    for d in items[1:]:
+        product = product * d
+    return product
+
 class AdditionNode(FunctionNode):
     '''
     Adds a set of values together. The values can be of any addable type, such as numbers, NumPy arrays,
