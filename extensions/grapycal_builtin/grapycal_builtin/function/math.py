@@ -27,6 +27,16 @@ def _product_items(items):
         product = product * d
     return product
 
+
+def _as_iterable(items):
+    if (
+        len(items) == 1
+        and isinstance(items[0], _Iterable)
+        and not isinstance(items[0], (str, bytes))
+    ):
+        return list(items[0])
+    return items
+
 class AdditionNode(FunctionNode):
     '''
     Adds a set of values together. The values can be of any addable type, such as numbers, NumPy arrays,
